@@ -5807,6 +5807,28 @@
           "ru": "Айкуи"
         },
         "added": "2026-11-27"
+      },
+      {
+        "id": "vladimir-avetisyan/Որտեղ ես ապրում",
+        "label": "Որտեղ ես ապրում",
+        "subtitle": "Վլադիմիր Ավետիսյան",
+        "src": "https://pub-2d663d6d59994b7fa7390c9851966548.r2.dev/audio/haj-poetner/featured/vladimir-avetisyan%2F%D5%88%D5%90%D5%8F%D4%B5%D5%82%20%D4%B5%D5%8D%20%D4%B1%D5%8A%D5%90%D5%88%D5%92%D5%84.mp3",
+        "explanation": {
+          "en": "Where Do You Live",
+          "ru": "Где ты живёшь"
+        },
+        "added": "2026-12-03"
+      },
+      {
+        "id": "vladimir-avetisyan/Ու չես իմանա",
+        "label": "Ու չես իմանա",
+        "subtitle": "Վլադիմիր Ավետիսյան",
+        "src": "https://pub-2d663d6d59994b7fa7390c9851966548.r2.dev/audio/haj-poetner/featured/vladimir-avetisyan%2F%D5%88%D5%92%20%D5%89%D4%B5%D5%8D%20%D4%BB%D5%84%D4%B1%D5%86%D4%B1.mp3",
+        "explanation": {
+          "en": "And You Won't Know",
+          "ru": "И ты не узнаешь"
+        },
+        "added": "2026-12-03"
       }
     ]
   }
