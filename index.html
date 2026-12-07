@@ -2704,6 +2704,13 @@
     return days >= 0 && days <= 30;
   }
 
+  // Alternative spellings of the artists, so search works in Armenian and Russian too
+  const ARTIST_ALIASES = {
+    'imastun': 'Իմաստուն Имастун',
+    'silva-gulanyan': 'Սիլվա Գուլանյան Сильва Гуланян',
+    'go-hara': 'Գո Հարա Го Хара',
+    'shakespeare-reimagined': 'Շեքսպիր Շեքսպիրի սոնետներ Шекспир Shakespeare',
+  };
   const POET_NAMES = {
     'vahan-teryan/': 'Վահան Տերյան', 'hamo-sahyan/': 'Համո Սահյան', 'parujr-sevak/': 'Պարույր Սևակ',
     'avetik-isahakyan/': 'Ավետիք Իսահակյան', 'aramayis-sahakyan/': 'Արամայիս Սահակյան',
@@ -4027,7 +4034,7 @@
       const poetI18n = poetKey ? (POET_NAME_I18N[POET_NAMES[poetKey]] || {}) : {};
       const poet = poetKey ? [POET_NAMES[poetKey], poetI18n.ru, poetI18n.en].filter(Boolean).join(' ').toLowerCase().normalize('NFC') : '';
       const explanation = (SONG_EXPLANATIONS[t.song] || '').toLowerCase().normalize('NFC');
-      return songArm.includes(q) || t.song.toLowerCase().normalize('NFC').includes(q) || t.artistName.toLowerCase().normalize('NFC').includes(q) || poet.includes(q) || explanation.includes(q);
+      return songArm.includes(q) || t.song.toLowerCase().normalize('NFC').includes(q) || t.artistName.toLowerCase().normalize('NFC').includes(q) || (ARTIST_ALIASES[t.artistId] || '').toLowerCase().includes(q) || poet.includes(q) || explanation.includes(q);
     });
 
     hits.sort((a, b) => {
