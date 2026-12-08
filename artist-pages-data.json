@@ -714,6 +714,27 @@
         "added": "2026-11-26"
       },
       {
+        "id": "hamardzakvir",
+        "label": "Համարձակվի՛ր",
+        "src": "https://pub-2d663d6d59994b7fa7390c9851966548.r2.dev/audio/imastun/%D5%80%D5%A1%D5%B4%D5%A1%D6%80%D5%B1%D5%A1%D5%AF%D5%BE%D5%AB%D6%80.mp3",
+        "explanation": {
+          "en": "Dare",
+          "ru": "Осмелься"
+        },
+        "added": "2026-12-08"
+      },
+      {
+        "id": "inch-e-sery",
+        "label": "Ինչ է սերը",
+        "subtitle": "Սիրո գաղտնի բաղադրատոմսը",
+        "src": "https://pub-2d663d6d59994b7fa7390c9851966548.r2.dev/audio/imastun/%D4%BB%D5%B6%D5%B9%20%D5%A7%20%D5%BD%D5%A5%D6%80%D5%A8.mp3",
+        "explanation": {
+          "en": "What Is Love — The Secret Recipe of Love",
+          "ru": "Что такое любовь — секретный рецепт любви"
+        },
+        "added": "2026-12-08"
+      },
+      {
         "id": "tanzn-ashnan-arevic",
         "label": "Տանձն Աշնան արևից",
         "src": "https://pub-2d663d6d59994b7fa7390c9851966548.r2.dev/audio/imastun/featured/%D5%8F%D5%A1%D5%B6%D5%B1%D5%B6%20%D4%B1%D5%B7%D5%B6%D5%A1%D5%B6%20%D5%A1%D6%80%D6%87%D5%AB%D6%81.mp3",
