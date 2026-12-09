@@ -5905,6 +5905,17 @@
           "ru": "Элегическая песня"
         },
         "added": "2026-12-07"
+      },
+      {
+        "id": "vladimir-avetisyan/Սեր իմ",
+        "label": "Սեր իմ",
+        "subtitle": "Վլադիմիր Ավետիսյան",
+        "src": "https://pub-2d663d6d59994b7fa7390c9851966548.r2.dev/audio/haj-poetner/featured/vladimir-avetisyan%2F%D5%8D%D5%A5%D6%80%20%D5%AB%D5%B4.mp3",
+        "explanation": {
+          "en": "My Love",
+          "ru": "Любовь моя"
+        },
+        "added": "2026-12-09"
       }
     ]
   }
