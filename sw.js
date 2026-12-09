@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'imastun-shell-v32';
+const CACHE_VERSION = 'imastun-shell-v33';
 const PLAYER_FIX_VERSION = 'unified-crossfade-v10';
 const APP_SHELL = [
   './', './index.html', './manifest.json', './logo.png', './audio-player-fix.js',
