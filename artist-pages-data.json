@@ -5949,6 +5949,28 @@
           "ru": "Потому что ты есть"
         },
         "added": "2026-12-10"
+      },
+      {
+        "id": "vladimir-avetisyan/Եթե ես կամ",
+        "label": "Եթե ես կամ",
+        "subtitle": "Վլադիմիր Ավետիսյան",
+        "src": "https://pub-2d663d6d59994b7fa7390c9851966548.r2.dev/audio/haj-poetner/featured/vladimir-avetisyan%2F%D4%B5%D4%B9%D4%B5%20%D4%B5%D5%8D%20%D4%BF%D4%B1%D5%84.mp3",
+        "explanation": {
+          "en": "If I Exist",
+          "ru": "Если я есть"
+        },
+        "added": "2026-12-11"
+      },
+      {
+        "id": "vladimir-avetisyan/Իմ խուլ ձայնի մեջ",
+        "label": "Իմ խուլ ձայնի մեջ",
+        "subtitle": "Վլադիմիր Ավետիսյան",
+        "src": "https://pub-2d663d6d59994b7fa7390c9851966548.r2.dev/audio/haj-poetner/featured/vladimir-avetisyan%2F%D4%BB%D5%84%20%D4%BD%D5%88%D5%92%D4%BC%20%D5%81%D4%B1%D5%85%D5%86%D4%BB%20%D5%84%D4%B5%D5%8B.mp3",
+        "explanation": {
+          "en": "In My Muted Voice",
+          "ru": "В моём глухом голосе"
+        },
+        "added": "2026-12-11"
       }
     ]
   }
