@@ -5971,6 +5971,28 @@
           "ru": "В моём глухом голосе"
         },
         "added": "2026-12-11"
+      },
+      {
+        "id": "vladimir-avetisyan/Ես կորցնում եմ",
+        "label": "Ես կորցնում եմ",
+        "subtitle": "Վլադիմիր Ավետիսյան",
+        "src": "https://pub-2d663d6d59994b7fa7390c9851966548.r2.dev/audio/haj-poetner/featured/vladimir-avetisyan%2F%D4%B5%D5%8D%20%D4%BF%D5%88%D5%90%D5%91%D5%86%D5%88%D5%92%D5%84%20%D4%B5%D5%84.mp3",
+        "explanation": {
+          "en": "I Am Losing",
+          "ru": "Я теряю"
+        },
+        "added": "2026-12-12"
+      },
+      {
+        "id": "vladimir-avetisyan/Հեռանում ես",
+        "label": "Հեռանում ես",
+        "subtitle": "Վլադիմիր Ավետիսյան",
+        "src": "https://pub-2d663d6d59994b7fa7390c9851966548.r2.dev/audio/haj-poetner/featured/vladimir-avetisyan%2F%D5%80%D4%B5%D5%8C%D4%B1%D5%86%D5%88%D5%92%D5%84%20%D4%B5%D5%8D.mp3",
+        "explanation": {
+          "en": "You Are Leaving",
+          "ru": "Ты уходишь"
+        },
+        "added": "2026-12-12"
       }
     ]
   }
