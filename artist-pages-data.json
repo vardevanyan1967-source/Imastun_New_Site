@@ -5993,6 +5993,28 @@
           "ru": "Ты уходишь"
         },
         "added": "2026-12-12"
+      },
+      {
+        "id": "vladimir-avetisyan/Խուլ է",
+        "label": "Խուլ է",
+        "subtitle": "Վլադիմիր Ավետիսյան",
+        "src": "https://pub-2d663d6d59994b7fa7390c9851966548.r2.dev/audio/haj-poetner/featured/vladimir-avetisyan%2F%D4%BD%D5%88%D5%92%D4%BC%20%D4%B7.mp3",
+        "explanation": {
+          "en": "It Is Deaf",
+          "ru": "Глухо"
+        },
+        "added": "2026-12-13"
+      },
+      {
+        "id": "vladimir-avetisyan/Մի հոգնած",
+        "label": "Մի հոգնած",
+        "subtitle": "Վլադիմիր Ավետիսյան",
+        "src": "https://pub-2d663d6d59994b7fa7390c9851966548.r2.dev/audio/haj-poetner/featured/vladimir-avetisyan%2F%D5%84%D4%BB%20%D5%80%D5%88%D4%B3%D5%86%D4%B1%D4%BE.mp3",
+        "explanation": {
+          "en": "A Weary One",
+          "ru": "Один усталый"
+        },
+        "added": "2026-12-13"
       }
     ]
   }
