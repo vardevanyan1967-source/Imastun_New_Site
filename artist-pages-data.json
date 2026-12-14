@@ -6015,6 +6015,28 @@
           "ru": "Один усталый"
         },
         "added": "2026-12-13"
+      },
+      {
+        "id": "vladimir-avetisyan/Մի հեռանա",
+        "label": "Մի հեռանա",
+        "subtitle": "Վլադիմիր Ավետիսյան",
+        "src": "https://pub-2d663d6d59994b7fa7390c9851966548.r2.dev/audio/haj-poetner/featured/vladimir-avetisyan%2F%D5%84%D4%BB%20%D5%80%D4%B5%D5%8C%D4%B1%D5%86%D4%B1.mp3",
+        "explanation": {
+          "en": "Don't Leave",
+          "ru": "Не уходи"
+        },
+        "added": "2026-12-14"
+      },
+      {
+        "id": "vladimir-avetisyan/Քո աչքերը չկան",
+        "label": "Քո աչքերը չկան",
+        "subtitle": "Վլադիմիր Ավետիսյան",
+        "src": "https://pub-2d663d6d59994b7fa7390c9851966548.r2.dev/audio/haj-poetner/featured/vladimir-avetisyan%2F%D5%94%D5%B8%20%D5%A1%D5%B9%D6%84%D5%A5%D6%80%D5%A8%20%D5%B9%D5%AF%D5%A1%D5%B6.mp3",
+        "explanation": {
+          "en": "Your Eyes Are Gone",
+          "ru": "Нет твоих глаз"
+        },
+        "added": "2026-12-14"
       }
     ]
   }
