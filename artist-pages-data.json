@@ -6037,6 +6037,17 @@
           "ru": "Нет твоих глаз"
         },
         "added": "2026-12-14"
+      },
+      {
+        "id": "vladimir-avetisyan/Առանց քեզ",
+        "label": "Առանց քեզ",
+        "subtitle": "Վլադիմիր Ավետիսյան",
+        "src": "https://pub-2d663d6d59994b7fa7390c9851966548.r2.dev/audio/haj-poetner/featured/vladimir-avetisyan%2F%D4%B1%D5%8C%D4%B1%D5%86%D5%91%20%D5%94%D4%B5%D4%B6.mp3",
+        "explanation": {
+          "en": "Without You",
+          "ru": "Без тебя"
+        },
+        "added": "2026-12-15"
       }
     ]
   }
