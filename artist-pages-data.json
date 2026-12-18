@@ -753,6 +753,26 @@
           "ru": "Моя далёкая мечта"
         },
         "added": "2026-12-16"
+      },
+      {
+        "id": "grkir-indz",
+        "label": "Գրկի՛ր ինձ",
+        "src": "https://pub-2d663d6d59994b7fa7390c9851966548.r2.dev/audio/imastun/%D4%B3%D6%80%D5%AF%D5%AB%D5%9B%D6%80%20%D5%AB%D5%B6%D5%B1.mp3",
+        "explanation": {
+          "en": "Hold Me",
+          "ru": "Обними меня"
+        },
+        "added": "2026-12-18"
+      },
+      {
+        "id": "mi-taqcru-hayacqd",
+        "label": "Մի՛ թաքցրու հայացքդ",
+        "src": "https://pub-2d663d6d59994b7fa7390c9851966548.r2.dev/audio/imastun/%D5%84%D5%AB%D5%9B%20%D5%A9%D5%A1%D6%84%D6%81%D6%80%D5%B8%D6%82%20%D5%B0%D5%A1%D5%B5%D5%A1%D6%81%D6%84%D5%A4.mp3",
+        "explanation": {
+          "en": "Don't Hide Your Gaze",
+          "ru": "Не прячь свой взгляд"
+        },
+        "added": "2026-12-18"
       }
     ]
   },
