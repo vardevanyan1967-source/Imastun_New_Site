@@ -783,6 +783,16 @@
           "ru": "Милая, родная"
         },
         "added": "2026-12-20"
+      },
+      {
+        "id": "erb-gishern-ijni",
+        "label": "Երբ Գիշերն Իջնի",
+        "src": "https://pub-2d663d6d59994b7fa7390c9851966548.r2.dev/audio/imastun/%D4%B5%D6%80%D5%A2%20%D4%B3%D5%AB%D5%B7%D5%A5%D6%80%D5%B6%20%D4%BB%D5%BB%D5%B6%D5%AB.mp3",
+        "explanation": {
+          "en": "When the Night Falls",
+          "ru": "Когда опустится ночь"
+        },
+        "added": "2026-12-22"
       }
     ]
   },
