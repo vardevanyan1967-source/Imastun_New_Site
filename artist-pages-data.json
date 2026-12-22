@@ -793,6 +793,26 @@
           "ru": "Когда опустится ночь"
         },
         "added": "2026-12-22"
+      },
+      {
+        "id": "der-ush-che-hy",
+        "label": "Դեռ ուշ չէ, սիրելի՛ս",
+        "src": "https://pub-2d663d6d59994b7fa7390c9851966548.r2.dev/audio/imastun/der-ush-che-hy.mp3",
+        "explanation": {
+          "en": "It's Not Too Late, My Love",
+          "ru": "Ещё не поздно, любовь моя"
+        },
+        "added": "2026-12-23"
+      },
+      {
+        "id": "der-ush-che-ru",
+        "label": "Ещё не поздно, любовь моя",
+        "src": "https://pub-2d663d6d59994b7fa7390c9851966548.r2.dev/audio/imastun/der-ush-che-ru.mp3",
+        "explanation": {
+          "hy": "Դեռ ուշ չէ, սիրելի՛ս",
+          "en": "It's Not Too Late, My Love"
+        },
+        "added": "2026-12-23"
       }
     ]
   },
