@@ -5506,6 +5506,28 @@
         "added": "2026-10-10"
       },
       {
+        "id": "hamo-sahyan/ՄԱՅՐԱՄՈՒՏ",
+        "label": "ՄԱՅՐԱՄՈՒՏ",
+        "subtitle": "Համո Սահյան",
+        "src": "https://pub-2d663d6d59994b7fa7390c9851966548.r2.dev/audio/haj-poetner/featured/hamo-sahyan%2F%D5%84%D4%B1%D5%85%D5%90%D4%B1%D5%84%D5%88%D5%92%D5%8F.mp3",
+        "explanation": {
+          "en": "Sunset",
+          "ru": "Закат"
+        },
+        "added": "2026-12-22"
+      },
+      {
+        "id": "hamo-sahyan/ՏԵՐԵՎԸ",
+        "label": "ՏԵՐԵՎԸ",
+        "subtitle": "Համո Սահյան",
+        "src": "https://pub-2d663d6d59994b7fa7390c9851966548.r2.dev/audio/haj-poetner/featured/hamo-sahyan%2F%D5%8F%D4%B5%D5%90%D4%B5%D5%8E%D4%B8.mp3",
+        "explanation": {
+          "en": "The Leaf",
+          "ru": "Листок"
+        },
+        "added": "2026-12-22"
+      },
+      {
         "id": "anne-mari/Բյուրեղ դարձիր",
         "label": "Բյուրեղ դարձիր",
         "subtitle": "Աննե Մարի",
