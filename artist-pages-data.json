@@ -6173,6 +6173,17 @@
           "ru": "Моей дочери Наире"
         },
         "added": "2026-12-20"
+      },
+      {
+        "id": "vladimir-avetisyan/Դու չգիտեի՞ր",
+        "label": "Դու չգիտեի՞ր",
+        "subtitle": "Վլադիմիր Ավետիսյան",
+        "src": "https://pub-2d663d6d59994b7fa7390c9851966548.r2.dev/audio/haj-poetner/featured/vladimir-avetisyan%2F%D4%B4%D5%88%D5%92%20%D5%89%D4%B3%D4%BB%D5%8F%D4%B5%D4%BB%D5%90.wav",
+        "explanation": {
+          "en": "Didn't You Know?",
+          "ru": "Ты не знала?"
+        },
+        "added": "2026-12-24"
       }
     ]
   }
