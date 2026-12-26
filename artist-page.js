@@ -1029,8 +1029,6 @@
   function refreshPoetChips() {
     document.querySelectorAll(".poet-filters [data-poet-filter]").forEach(function (button) {
       var label = poetNameL(button.dataset.poetFilter);
-      var badge = button.querySelector(".poet-card-count");
-      if (badge) label += " — " + badge.textContent + " " + tr("songWord");
       button.setAttribute("aria-label", label);
       button.setAttribute("title", label);
       var text = button.querySelector(".poet-card-name");
@@ -1051,9 +1049,7 @@
     if (!artist || artist.id !== "haj-poetner" || document.getElementById("poet-filter-wrap")) return;
     var poetNames = [];
     var poetCards = {};
-    var poetCounts = {};
     TRACKS.forEach(function (track) {
-      if (track.subtitle) poetCounts[track.subtitle] = (poetCounts[track.subtitle] || 0) + 1;
       if (track.subtitle && poetNames.indexOf(track.subtitle) < 0) {
         poetNames.push(track.subtitle);
         poetCards[track.subtitle] = poetCardUrl(track.id);
@@ -1079,8 +1075,7 @@
         return '<button class="poet-chip poet-card" type="button" data-poet-filter="' + escapeHtml(name) +
           '" aria-label="' + escapeHtml(poetNameL(name)) + '" title="' + escapeHtml(poetNameL(name)) + '" aria-pressed="false">' +
           '<img src="' + escapeHtml(poetCards[name]) + '" alt="" loading="lazy" onerror="this.parentNode.classList.add(\'no-card\')">' +
-          '<span class="poet-card-name">' + escapeHtml(poetNameL(name)) + '</span>' +
-          '<span class="poet-card-count" aria-hidden="true">' + (poetCounts[name] || 0) + '</span></button>';
+          '<span class="poet-card-name">' + escapeHtml(poetNameL(name)) + '</span></button>';
       }).join("") + '</div>';
 
     document.querySelector(".toolbar").insertAdjacentElement("afterend", wrap);

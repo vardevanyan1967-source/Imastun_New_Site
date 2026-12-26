@@ -1104,10 +1104,15 @@ body[data-language] .player-progress input{
 }
 .poet-divider small{
   flex:0 0 auto;
-  color:var(--muted);
-  font:600 8px 'Syne',sans-serif;
-  letter-spacing:.12em;
-  text-transform:uppercase
+  padding:5px 14px;
+  border:1px solid color-mix(in srgb,var(--language-accent) 60%,transparent);
+  border-radius:999px;
+  background:color-mix(in srgb,var(--language-accent) 14%,transparent);
+  color:var(--language-accent);
+  font:700 15px 'Noto Serif Armenian',Georgia,serif;
+  letter-spacing:.02em;
+  text-transform:none;
+  white-space:nowrap
 }
 @media(max-width:700px){
   .poet-filter-wrap{margin:0 8px 10px;padding:9px 8px}
@@ -1381,6 +1386,5 @@ body[data-artist-id="haj-poetner"]:not(.light-mode){
   .poet-filters .poet-card{flex-basis:calc((100% - 30px) / 4)}
 }
 
-/* Songs per poet: badge on each portrait + total on the "All" chip */
-.poet-card .poet-card-count{position:absolute;top:6px;right:6px;min-width:26px;height:26px;padding:0 7px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;border-radius:13px;background:rgba(20,14,8,.88);color:#ecd28a;border:1px solid rgba(201,168,76,.75);font:700 13px/1 'Noto Serif Armenian',Georgia,serif;pointer-events:none;box-shadow:0 2px 6px rgba(0,0,0,.5)}
+/* Total on the "All" chip */
 .poet-all-count{margin-left:6px;padding:2px 8px;border-radius:12px;background:rgba(201,168,76,.18);font-weight:700}
