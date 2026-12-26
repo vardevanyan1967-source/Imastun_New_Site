@@ -1029,6 +1029,8 @@
   function refreshPoetChips() {
     document.querySelectorAll(".poet-filters [data-poet-filter]").forEach(function (button) {
       var label = poetNameL(button.dataset.poetFilter);
+      var badge = button.querySelector(".poet-card-count");
+      if (badge) label += " — " + badge.textContent + " " + tr("songWord");
       button.setAttribute("aria-label", label);
       button.setAttribute("title", label);
       var text = button.querySelector(".poet-card-name");
@@ -1049,7 +1051,9 @@
     if (!artist || artist.id !== "haj-poetner" || document.getElementById("poet-filter-wrap")) return;
     var poetNames = [];
     var poetCards = {};
+    var poetCounts = {};
     TRACKS.forEach(function (track) {
+      if (track.subtitle) poetCounts[track.subtitle] = (poetCounts[track.subtitle] || 0) + 1;
       if (track.subtitle && poetNames.indexOf(track.subtitle) < 0) {
         poetNames.push(track.subtitle);
         poetCards[track.subtitle] = poetCardUrl(track.id);
@@ -1068,14 +1072,15 @@
     wrap.id = "poet-filter-wrap";
     wrap.innerHTML =
       '<div class="poet-filter-head"><span class="poet-filter-title" data-i18n="poets">' + escapeHtml(tr("poets")) + '</span>' +
-      '<button class="poet-chip active" type="button" data-poet-filter="all" data-i18n="all" aria-pressed="true">' +
-      escapeHtml(tr("all")) + '</button></div>' +
+      '<button class="poet-chip active" type="button" data-poet-filter="all" aria-pressed="true">' +
+      '<span data-i18n="all">' + escapeHtml(tr("all")) + '</span> <span class="poet-all-count">' + TRACKS.length + '</span></button></div>' +
       '<div class="poet-filters" role="group" aria-label="' + escapeHtml(tr("poets")) + '">' +
       poetNames.map(function (name) {
         return '<button class="poet-chip poet-card" type="button" data-poet-filter="' + escapeHtml(name) +
           '" aria-label="' + escapeHtml(poetNameL(name)) + '" title="' + escapeHtml(poetNameL(name)) + '" aria-pressed="false">' +
           '<img src="' + escapeHtml(poetCards[name]) + '" alt="" loading="lazy" onerror="this.parentNode.classList.add(\'no-card\')">' +
-          '<span class="poet-card-name">' + escapeHtml(poetNameL(name)) + '</span></button>';
+          '<span class="poet-card-name">' + escapeHtml(poetNameL(name)) + '</span>' +
+          '<span class="poet-card-count" aria-hidden="true">' + (poetCounts[name] || 0) + '</span></button>';
       }).join("") + '</div>';
 
     document.querySelector(".toolbar").insertAdjacentElement("afterend", wrap);
@@ -1164,10 +1169,13 @@
       if (track.added && !NEW_SONGS[track.id]) NEW_SONGS[track.id] = track.added;
     });
     if (artist.id !== "haj-poetner" && artist.id !== "shakespeare-reimagined") TRACKS = sortTracks(TRACKS);
-    // the poets are listed in Armenian alphabetical order of their names (songs of one poet keep their order)
+    // the poets are listed in Armenian alphabetical order of their names, and each poet's songs in alphabetical order of the song titles (Armenian titles first)
     if (artist.id === "haj-poetner") {
+      var isArmenianTitle = function (track) { return /[԰-֏]/.test(String(track.label || "")) ? 0 : 1; };
       TRACKS = TRACKS.map(function (track, i) { return { track: track, i: i }; }).sort(function (a, b) {
-        return String(a.track.subtitle || "").localeCompare(String(b.track.subtitle || ""), "hy") || a.i - b.i;
+        return String(a.track.subtitle || "").localeCompare(String(b.track.subtitle || ""), "hy") ||
+          isArmenianTitle(a.track) - isArmenianTitle(b.track) ||
+          String(a.track.label || "").localeCompare(String(b.track.label || ""), "hy") || a.i - b.i;
       }).map(function (entry) { return entry.track; });
     }
     document.documentElement.style.setProperty("--cover-position", artist.coverPosition || "center");
