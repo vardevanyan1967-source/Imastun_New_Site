@@ -823,6 +823,16 @@
           "ru": "Негасимая и бесконечная любовь"
         },
         "added": "2026-12-26"
+      },
+      {
+        "id": "tavshya-tariq",
+        "label": "Թավշյա տարիք",
+        "src": "https://pub-2d663d6d59994b7fa7390c9851966548.r2.dev/audio/imastun/%D4%B9%D5%A1%D5%BE%D5%B7%D5%B5%D5%A1%20%D5%BF%D5%A1%D6%80%D5%AB%D6%84.mp3",
+        "explanation": {
+          "en": "Velvet Age (lyrics: Larisa Dmitrieva)",
+          "ru": "Бархатный возраст (слова: Лариса Дмитриева)"
+        },
+        "added": "2026-12-26"
       }
     ]
   },
