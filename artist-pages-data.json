@@ -833,6 +833,26 @@
           "ru": "Бархатный возраст (слова: Лариса Дмитриева)"
         },
         "added": "2026-12-26"
+      },
+      {
+        "id": "es-qez-mi-or-kstem",
+        "label": "Ես քեզ մի օր կստեմ",
+        "src": "https://pub-2d663d6d59994b7fa7390c9851966548.r2.dev/audio/imastun/es-qez-mi-or-kstem.mp3",
+        "explanation": {
+          "en": "One Day I Will Lie to You",
+          "ru": "Однажды я тебе солгу"
+        },
+        "added": "2026-12-28"
+      },
+      {
+        "id": "du-meghavor-es",
+        "label": "Դու մեղավոր ես",
+        "src": "https://pub-2d663d6d59994b7fa7390c9851966548.r2.dev/audio/imastun/du-meghavor-es.mp3",
+        "explanation": {
+          "en": "It's Your Fault",
+          "ru": "Ты виновата"
+        },
+        "added": "2026-12-28"
       }
     ]
   },
