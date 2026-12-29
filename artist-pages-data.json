@@ -873,6 +873,16 @@
           "ru": "Однажды я тебя поцелую"
         },
         "added": "2026-12-29"
+      },
+      {
+        "id": "du-ushacel-es",
+        "label": "Դու ուշացել ես",
+        "src": "https://pub-2d663d6d59994b7fa7390c9851966548.r2.dev/audio/imastun/du-ushacel-es.mp3",
+        "explanation": {
+          "en": "You Are Late",
+          "ru": "Ты опоздала"
+        },
+        "added": "2026-12-30"
       }
     ]
   },
