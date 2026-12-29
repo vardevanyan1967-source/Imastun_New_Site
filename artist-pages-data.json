@@ -6266,6 +6266,17 @@
           "ru": "Мы пришли"
         },
         "added": "2026-12-29"
+      },
+      {
+        "id": "gohar-hovhannisyan/Գիշերային պարահանդես",
+        "label": "Գիշերային պարահանդես",
+        "subtitle": "Գոհար Հովհաննիսյան",
+        "src": "https://pub-2d663d6d59994b7fa7390c9851966548.r2.dev/audio/haj-poetner/featured/gohar-hovhannisyan%2F%D4%B3%D4%BB%D5%87%D4%B5%D5%90%D4%B1%D5%85%D4%BB%D5%86%20%D5%8A%D4%B1%D5%90%D4%B1%D5%80%D4%B1%D5%86%D4%B4%D4%B5%D5%8D.mp3",
+        "explanation": {
+          "en": "Night Ball",
+          "ru": "Ночной бал"
+        },
+        "added": "2026-12-30"
       }
     ]
   }
