@@ -6255,6 +6255,17 @@
           "ru": "О, любовь моя"
         },
         "added": "2026-12-26"
+      },
+      {
+        "id": "vladimir-avetisyan/Մենք եկանք",
+        "label": "Մենք եկանք",
+        "subtitle": "Վլադիմիր Ավետիսյան",
+        "src": "https://pub-2d663d6d59994b7fa7390c9851966548.r2.dev/audio/haj-poetner/featured/vladimir-avetisyan%2F%D5%84%D4%B5%D5%86%D5%94%20%D4%B5%D4%BF%D4%B1%D5%86%D5%94.mp3",
+        "explanation": {
+          "en": "We Came",
+          "ru": "Мы пришли"
+        },
+        "added": "2026-12-29"
       }
     ]
   }
