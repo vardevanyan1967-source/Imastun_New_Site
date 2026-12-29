@@ -853,6 +853,26 @@
           "ru": "Ты виновата"
         },
         "added": "2026-12-28"
+      },
+      {
+        "id": "es-qez-chei-spasum",
+        "label": "Ես քեզ չէի սպասում",
+        "src": "https://pub-2d663d6d59994b7fa7390c9851966548.r2.dev/audio/imastun/es-qez-chei-spasum.mp3",
+        "explanation": {
+          "en": "I Was Not Expecting You",
+          "ru": "Я тебя не ждал"
+        },
+        "added": "2026-12-29"
+      },
+      {
+        "id": "mi-or-es-qez-khamburem",
+        "label": "Մի օր ես քեզ կհամբուրեմ",
+        "src": "https://pub-2d663d6d59994b7fa7390c9851966548.r2.dev/audio/imastun/mi-or-es-qez-khamburem.mp3",
+        "explanation": {
+          "en": "One Day I Will Kiss You",
+          "ru": "Однажды я тебя поцелую"
+        },
+        "added": "2026-12-29"
       }
     ]
   },
