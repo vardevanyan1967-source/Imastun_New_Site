@@ -883,6 +883,26 @@
           "ru": "Ты опоздала"
         },
         "added": "2026-12-30"
+      },
+      {
+        "id": "dzyuny",
+        "label": "Ձյունը",
+        "src": "https://pub-2d663d6d59994b7fa7390c9851966548.r2.dev/audio/imastun/dzyuny.mp3",
+        "explanation": {
+          "en": "The Snow",
+          "ru": "Снег"
+        },
+        "added": "2026-12-30"
+      },
+      {
+        "id": "kruzhi-snezhok",
+        "label": "Кружи, снежок",
+        "src": "https://pub-2d663d6d59994b7fa7390c9851966548.r2.dev/audio/imastun/kruzhi-snezhok.mp3",
+        "explanation": {
+          "en": "Whirl, Little Snow",
+          "ru": "Кружи, снежок"
+        },
+        "added": "2026-12-30"
       }
     ]
   },
