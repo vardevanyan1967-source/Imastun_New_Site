@@ -903,6 +903,26 @@
           "ru": "Кружи, снежок"
         },
         "added": "2026-12-30"
+      },
+      {
+        "id": "shnorhakal-em-heracox-tari",
+        "label": "Շնորհակալ եմ, հեռացող տարի",
+        "src": "https://pub-2d663d6d59994b7fa7390c9851966548.r2.dev/audio/imastun/shnorhakal-em-heracox-tari.mp3",
+        "explanation": {
+          "en": "Thank You, Departing Year (based on a poem by Svetlana Chekolaeva)",
+          "ru": "Спасибо, уходящий год (по мотивам стихов Светланы Чеколаевой)"
+        },
+        "added": "2026-12-31"
+      },
+      {
+        "id": "spasibo-uhodyashchiy-god",
+        "label": "Спасибо, уходящий год",
+        "src": "https://pub-2d663d6d59994b7fa7390c9851966548.r2.dev/audio/imastun/spasibo-uhodyashchiy-god.mp3",
+        "explanation": {
+          "en": "Thank You, Departing Year (lyrics: Svetlana Chekolaeva)",
+          "ru": "Спасибо, уходящий год (стихи: Светлана Чеколаева)"
+        },
+        "added": "2026-12-31"
       }
     ]
   },
