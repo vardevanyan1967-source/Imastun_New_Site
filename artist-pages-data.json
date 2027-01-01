@@ -923,6 +923,16 @@
           "ru": "Спасибо, уходящий год (стихи: Светлана Чеколаева)"
         },
         "added": "2026-12-31"
+      },
+      {
+        "id": "es-qez-chem-sirum",
+        "label": "Ես քեզ չեմ սիրում",
+        "src": "https://pub-2d663d6d59994b7fa7390c9851966548.r2.dev/audio/imastun/es-qez-chem-sirum.mp3",
+        "explanation": {
+          "en": "I Don't Love You",
+          "ru": "Я тебя не люблю"
+        },
+        "added": "2027-01-01"
       }
     ]
   },
@@ -6327,6 +6337,28 @@
           "ru": "Ночной бал"
         },
         "added": "2026-12-30"
+      },
+      {
+        "id": "vladimir-avetisyan/Հեռու մի աշխարհ",
+        "label": "Հեռու մի աշխարհ",
+        "subtitle": "Վլադիմիր Ավետիսյան",
+        "src": "https://pub-2d663d6d59994b7fa7390c9851966548.r2.dev/audio/haj-poetner/featured/vladimir-avetisyan%2F%D5%80%D4%B5%D5%8C%D5%88%D5%92%20%D5%84%D4%BB%20%D4%B1%D5%87%D4%BD%D4%B1%D5%90%D5%80.mp3",
+        "explanation": {
+          "en": "A Distant World",
+          "ru": "Далёкий мир"
+        },
+        "added": "2027-01-01"
+      },
+      {
+        "id": "vladimir-avetisyan/Հայաստան աշխարհ",
+        "label": "Հայաստան աշխարհ",
+        "subtitle": "Վլադիմիր Ավետիսյան",
+        "src": "https://pub-2d663d6d59994b7fa7390c9851966548.r2.dev/audio/haj-poetner/featured/vladimir-avetisyan%2F%D5%80%D4%B1%D5%85%D4%B1%D5%8D%D5%8F%D4%B1%D5%86%20%D4%B1%D5%87%D4%BD%D4%B1%D5%90%D5%80.mp3",
+        "explanation": {
+          "en": "Armenia, My World",
+          "ru": "Армения — мой мир"
+        },
+        "added": "2027-01-01"
       }
     ]
   }
