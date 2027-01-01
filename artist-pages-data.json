@@ -943,6 +943,16 @@
           "ru": "Тихо падает снег"
         },
         "added": "2027-01-01"
+      },
+      {
+        "id": "im-menakutyuny",
+        "label": "Իմ մենակությունը",
+        "src": "https://pub-2d663d6d59994b7fa7390c9851966548.r2.dev/audio/imastun/im-menakutyuny.mp3",
+        "explanation": {
+          "en": "My Loneliness",
+          "ru": "Моё одиночество"
+        },
+        "added": "2027-01-02"
       }
     ]
   },
