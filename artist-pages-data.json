@@ -933,6 +933,16 @@
           "ru": "Я тебя не люблю"
         },
         "added": "2027-01-01"
+      },
+      {
+        "id": "meghm-dzyun-e-ijnum",
+        "label": "Մեղմ ձյուն է իջնում",
+        "src": "https://pub-2d663d6d59994b7fa7390c9851966548.r2.dev/audio/imastun/meghm-dzyun-e-ijnum.mp3",
+        "explanation": {
+          "en": "Soft Snow Is Falling",
+          "ru": "Тихо падает снег"
+        },
+        "added": "2027-01-01"
       }
     ]
   },
