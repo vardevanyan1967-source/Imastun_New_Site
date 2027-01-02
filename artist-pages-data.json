@@ -2474,6 +2474,16 @@
           "ru": "Любовь"
         },
         "added": "2026-10-30"
+      },
+      {
+        "id": "karotel-em",
+        "label": "Կարոտել եմ",
+        "src": "https://pub-2d663d6d59994b7fa7390c9851966548.r2.dev/audio/silva-gulanyan/featured/karotel-em.mp3",
+        "explanation": {
+          "en": "I Have Missed It",
+          "ru": "Я скучаю"
+        },
+        "added": "2027-01-02"
       }
     ]
   },
