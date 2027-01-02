@@ -953,6 +953,26 @@
           "ru": "Моё одиночество"
         },
         "added": "2027-01-02"
+      },
+      {
+        "id": "es-qez-grkel-em",
+        "label": "Ես քեզ գրկել եմ",
+        "src": "https://pub-2d663d6d59994b7fa7390c9851966548.r2.dev/audio/imastun/es-qez-grkel-em.mp3",
+        "explanation": {
+          "en": "I Have Held You",
+          "ru": "Я тебя обнимал"
+        },
+        "added": "2027-01-02"
+      },
+      {
+        "id": "mi-senyak-aranc-pateri",
+        "label": "Մի սենյակ՝ առանց պատերի",
+        "src": "https://pub-2d663d6d59994b7fa7390c9851966548.r2.dev/audio/imastun/mi-senyak-aranc-pateri.mp3",
+        "explanation": {
+          "en": "A Room Without Walls",
+          "ru": "Комната без стен"
+        },
+        "added": "2027-01-02"
       }
     ]
   },
